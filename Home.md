@@ -1,4 +1,4 @@
 Welcome to the Memeitu11 wiki!
 
-# personas
-# user stories
+[Personas](https://github.com/hernqvistdaniel/Memeitu11/wiki/personas)
+[User Stories](https://github.com/hernqvistdaniel/Memeitu11/wiki/User-Stories)
