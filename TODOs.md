@@ -4,9 +4,7 @@ FRÅGOR:
 TODO:
 
 * Kunna ändra och ta bort kommentarer 
-* Admin ska kunna göra folk till moderators
 * Admin ska kunna ändra och ta bort alla comments.
-* Gör något kul med adminsidan, ändra design.
 
 TODO MINDRE VIKTIGA:
 
@@ -44,3 +42,5 @@ GJORT IDAG:
 
 * Göra fler än top3 posts.. typ newest posts osv..
 * Admin ska kunna deletea users.
+* Admin ska kunna göra folk till moderators
+* Gör något kul med adminsidan, ändra design.
