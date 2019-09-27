@@ -6,6 +6,7 @@ TODO:
 * Kunna ändra och ta bort kommentarer 
 * Admin ska kunna ändra och ta bort alla comments.
 * Redirecta till post när man publicerat den.
+* Fixa så att om man låter picLink vara blank så blir det en default bild.
 
 TODO MINDRE VIKTIGA:
 
