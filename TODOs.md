@@ -5,6 +5,7 @@ TODO:
 
 * Kunna ändra och ta bort kommentarer 
 * Admin ska kunna ändra och ta bort alla comments.
+* Redirecta till post när man publicerat den.
 
 TODO MINDRE VIKTIGA:
 
