@@ -7,7 +7,7 @@ TODO:
 * Admin ska kunna ändra och ta bort alla comments.
 * Redirecta till post när man publicerat den.
 * Fixa så att om man låter picLink vara blank så blir det en default bild.
-
+* Fixa en BACK-knapp till viktiga ställen, t.ex där man precis postat något.
 TODO MINDRE VIKTIGA:
 
 * Last login?
