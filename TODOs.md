@@ -10,7 +10,6 @@ TODO MINDRE VIKTIGA:
 
 * Last login?
 * Lägga till någon rolig bild i welcome?
-* Göra något roligare med user-profile
 * Darkmode?
 * Göra forms för room och posts bredare?
 * Ändra loggan till meme : it istället för memet eller ändra all text.
@@ -37,6 +36,7 @@ GJORT TIDIGARE:
 * Totala points för en användare?
 * Totala kommentarer?
 * Ska alla kunna klicka upp någons profile? Eller bara admin??
+* Göra något roligare med user-profile
 
 GJORT IDAG:
 
