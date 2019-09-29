@@ -9,6 +9,7 @@ Bettan works with administration in the county, she hates her work and procrasti
 
 
 ## **Britt-Marie, 45**, Moderator
+Britt-Marie is a long time user of memeit, she started off by writing posts and comments. When being online a little too much, she grew bored, she started to become a forum-police. Telling people what they should not write and how to properly re-write something. She also often reached out to the admin/creator of the application telling how some people could not behave. With a good user record, she became a moderator. Now she seldom write any new posts, instead she is lurking the forums, in search for wrongs and faults, with the authority to strike with brute force if necessary.
 
-
-## **Kajsa-Stina, 32**, Admin
+## **Benke, aka Data-Benke, 32**, Admin
+Benke is one of the original developers of the site, he now has taken sometime off. He is not part of the team that keeps implementing new features. Though he still has the admin-status. Still having access to the database and the authority to get rid of users that may be bots or trolls. He is getting atleast 10-15 feedback emails every week from moderators that he gladly takes care of. He is also using memeit as his number one source of news, ofcourse.
